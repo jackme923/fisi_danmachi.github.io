@@ -1,0 +1,404 @@
+:root {
+    --abismo-marino: #091318;
+    --pizarra-agua: #10232B;
+    --panel-laberinto: #152D37;
+    --cian-agua: #06B6D4;
+    --cian-claro: #67E8F9;
+    --musgo-calabozo: #65A30D;
+    --alerta-juggernaut: #E11D48;
+    --texto-espuma: #E6F4F7;
+    --texto-bruma: #9FC0CB;
+    --borde-agua: rgba(6, 182, 212, 0.28);
+    --sombra-abismo: 0 20px 44px rgba(0, 0, 0, 0.62);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(180deg, #060D11 0%, var(--abismo-marino) 40%, #0D1E25 100%);
+    color: var(--texto-espuma);
+    line-height: 1.76;
+    min-height: 100vh;
+}
+
+/* ---------------- ENCABEZADO ---------------- */
+.encabezado-t4a {
+    background-color: rgba(9, 19, 24, 0.95);
+    border-bottom: 3px solid var(--cian-agua);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.5);
+}
+
+.contenedor-header {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0.9rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.titulo-barra {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.badge-t4a {
+    background: linear-gradient(135deg, var(--cian-agua) 0%, #0284C7 100%);
+    color: #03151B;
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    padding: 0.28rem 0.78rem;
+    border-radius: 6px;
+}
+
+.arco-barra {
+    color: var(--texto-bruma);
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.nav-top {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+}
+
+.item-nav {
+    text-decoration: none;
+    color: var(--texto-espuma);
+    border: 1px solid var(--borde-agua);
+    padding: 0.45rem 0.95rem;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.item-nav:hover {
+    background-color: rgba(6, 182, 212, 0.16);
+    border-color: var(--cian-claro);
+}
+
+.item-centro {
+    border-color: rgba(101, 163, 13, 0.65);
+    color: #BEF264;
+}
+
+.item-siguiente {
+    background-color: var(--alerta-juggernaut);
+    border-color: var(--alerta-juggernaut);
+    color: #FFFFFF;
+}
+
+.item-siguiente:hover {
+    background-color: #BE123C;
+    border-color: #FB7185;
+}
+
+/* ---------------- HERO TEMPORADA 4 PARTE 1 ---------------- */
+.hero-t4a {
+    background:
+        radial-gradient(circle at 15% 25%, rgba(6, 182, 212, 0.24) 0%, transparent 48%),
+        radial-gradient(circle at 86% 80%, rgba(225, 29, 72, 0.18) 0%, transparent 45%),
+        linear-gradient(135deg, #0A181F 0%, #122933 65%, #1A1922 100%);
+    padding: 3.3rem 1.5rem;
+    border-bottom: 1px solid var(--borde-agua);
+}
+
+.hero-grid {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 305px 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.caja-poster {
+    background-color: var(--panel-laberinto);
+    border: 2px solid var(--cian-agua);
+    border-radius: 15px;
+    padding: 0.75rem;
+    box-shadow: 0 0 26px rgba(6, 182, 212, 0.22), var(--sombra-abismo);
+}
+
+.caja-poster img {
+    width: 100%;
+    height: auto;
+    border-radius: 9px;
+    display: block;
+}
+
+.caja-poster figcaption {
+    margin-top: 0.65rem;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--texto-bruma);
+}
+
+.sello-arco {
+    display: inline-block;
+    background-color: rgba(225, 29, 72, 0.16);
+    border: 1px solid rgba(251, 113, 133, 0.55);
+    color: #FDA4AF;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.85rem;
+}
+
+.hero-contenido h1 {
+    font-size: clamp(1.85rem, 3.1vw, 2.68rem);
+    line-height: 1.2;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+}
+
+.resumen-t4a {
+    color: #CBE4EC;
+    font-size: 1.03rem;
+    margin-bottom: 1.5rem;
+}
+
+.etiquetas-datos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.72rem;
+}
+
+.etiquetas-datos span {
+    background-color: rgba(9, 19, 24, 0.75);
+    border-left: 3px solid var(--cian-agua);
+    border-top: 1px solid rgba(6, 182, 212, 0.2);
+    border-right: 1px solid rgba(6, 182, 212, 0.2);
+    border-bottom: 1px solid rgba(6, 182, 212, 0.2);
+    padding: 0.45rem 0.92rem;
+    border-radius: 6px;
+    font-size: 0.88rem;
+}
+
+.etiquetas-datos strong {
+    color: var(--cian-claro);
+}
+
+/* ---------------- CONTENIDO PRINCIPAL ---------------- */
+.contenedor-cuerpo {
+    max-width: 1060px;
+    margin: 2.7rem auto;
+    padding: 0 1.5rem;
+}
+
+.articulo-t4a {
+    background-color: var(--pizarra-agua);
+    border: 1px solid var(--borde-agua);
+    border-radius: 18px;
+    padding: 2.8rem 3.1rem;
+    box-shadow: var(--sombra-abismo);
+}
+
+.bloque-t4a {
+    margin-bottom: 2.25rem;
+}
+
+.bloque-t4a h2,
+.bloque-ficha h2,
+.bloque-media h2 {
+    font-size: 1.52rem;
+    color: var(--cian-claro);
+    margin-bottom: 1rem;
+    padding-left: 0.95rem;
+    border-left: 4px solid var(--alerta-juggernaut);
+}
+
+.bloque-t4a p {
+    text-align: justify;
+    margin-bottom: 1.05rem;
+    color: var(--texto-espuma);
+    font-size: 1.02rem;
+}
+
+/* ---------------- FICHA TÉCNICA ---------------- */
+.bloque-ficha {
+    margin: 2.5rem 0;
+}
+
+.tabla-scroll {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--borde-agua);
+}
+
+.tabla-t4a {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--panel-laberinto);
+}
+
+.tabla-t4a th,
+.tabla-t4a td {
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(103, 232, 249, 0.12);
+}
+
+.tabla-t4a th {
+    width: 32%;
+    background-color: rgba(6, 182, 212, 0.18);
+    color: var(--cian-claro);
+    font-weight: 700;
+}
+
+.tabla-t4a tr:last-child th,
+.tabla-t4a tr:last-child td {
+    border-bottom: none;
+}
+
+/* ---------------- MULTIMEDIA ---------------- */
+.bloque-media {
+    margin: 2.5rem 0;
+    padding-top: 1.8rem;
+    border-top: 1px solid var(--borde-agua);
+}
+
+.grid-media-t4a {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.modulo-media {
+    background-color: var(--panel-laberinto);
+    border: 1px solid var(--borde-agua);
+    border-top: 4px solid var(--alerta-juggernaut);
+    border-radius: 14px;
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.modulo-media h3 {
+    color: #FDA4AF;
+    font-size: 1.07rem;
+}
+
+.modulo-media p {
+    font-size: 0.92rem;
+    color: var(--texto-bruma);
+}
+
+.modulo-media audio {
+    width: 100%;
+    margin-top: auto;
+}
+
+.modulo-media video {
+    width: 100%;
+    border-radius: 10px;
+    background-color: #050B0E;
+    max-height: 280px;
+}
+
+/* ---------------- NAVEGACIÓN OBLIGATORIA INFERIOR ---------------- */
+.nav-inferior-t4a {
+    margin-top: 2.6rem;
+    padding-top: 1.8rem;
+    border-top: 2px solid var(--cian-agua);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.boton-t4a {
+    text-decoration: none;
+    text-align: center;
+    padding: 0.85rem 1.2rem;
+    border-radius: 10px;
+    font-weight: 800;
+    transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.boton-ant {
+    background-color: var(--panel-laberinto);
+    color: var(--cian-claro);
+    border: 2px solid var(--cian-agua);
+}
+
+.boton-ant:hover {
+    background-color: var(--cian-agua);
+    color: var(--abismo-marino);
+    transform: translateY(-2px);
+}
+
+.boton-reg {
+    background-color: rgba(101, 163, 13, 0.16);
+    color: #BEF264;
+    border: 2px solid var(--musgo-calabozo);
+}
+
+.boton-reg:hover {
+    background-color: var(--musgo-calabozo);
+    color: #071204;
+}
+
+.boton-sig {
+    background: linear-gradient(135deg, var(--alerta-juggernaut) 0%, #9F1239 100%);
+    color: #FFFFFF;
+    border: 2px solid transparent;
+    box-shadow: 0 8px 20px rgba(225, 29, 72, 0.32);
+}
+
+.boton-sig:hover {
+    background: linear-gradient(135deg, #F43F5E 0%, var(--alerta-juggernaut) 100%);
+    transform: translateY(-2px);
+}
+
+/* ---------------- PIE DE PÁGINA ---------------- */
+.pie-t4a {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    color: var(--texto-bruma);
+    font-size: 0.9rem;
+    background-color: #050B0E;
+    border-top: 2px solid rgba(6, 182, 212, 0.32);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 860px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .caja-poster {
+        max-width: 310px;
+        margin: 0 auto;
+    }
+
+    .articulo-t4a {
+        padding: 1.8rem 1.4rem;
+    }
+
+    .grid-media-t4a,
+    .nav-inferior-t4a {
+        grid-template-columns: 1fr;
+    }
+}

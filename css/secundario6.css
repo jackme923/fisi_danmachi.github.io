@@ -1,0 +1,416 @@
+:root {
+    --obsidiana-real: #120D1D;
+    --purpura-folkvangr: #1D1430;
+    --panel-diosa: #271C3F;
+    --amatista-freya: #A855F7;
+    --lila-brillante: #D8B4FE;
+    --rosa-festival: #F472B6;
+    --oro-divino: #FBBF24;
+    --plata-lunar: #F1EEF8;
+    --texto-suave: #C7BBD9;
+    --borde-amatista: rgba(168, 85, 247, 0.34);
+    --sombra-imperial: 0 20px 46px rgba(5, 2, 12, 0.65);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(180deg, #0B0713 0%, var(--obsidiana-real) 45%, #191029 100%);
+    color: var(--plata-lunar);
+    line-height: 1.76;
+    min-height: 100vh;
+}
+
+/* ---------------- ENCABEZADO ---------------- */
+.encabezado-t5 {
+    background-color: rgba(15, 10, 26, 0.94);
+    border-bottom: 3px solid var(--amatista-freya);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.contenedor-header {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0.9rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.marca-t5 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.insignia-t5 {
+    background: linear-gradient(135deg, var(--amatista-freya) 0%, var(--rosa-festival) 100%);
+    color: #160924;
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.28rem 0.78rem;
+    border-radius: 6px;
+}
+
+.subtitulo-t5 {
+    color: var(--texto-suave);
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.nav-superior {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+}
+
+.enlace-nav {
+    text-decoration: none;
+    color: var(--plata-lunar);
+    border: 1px solid var(--borde-amatista);
+    padding: 0.45rem 0.95rem;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.enlace-nav:hover {
+    background-color: rgba(168, 85, 247, 0.18);
+    border-color: var(--lila-brillante);
+}
+
+.enlace-regresar {
+    border-color: rgba(251, 191, 36, 0.5);
+    color: #FDE68A;
+}
+
+.enlace-siguiente {
+    background: linear-gradient(135deg, var(--rosa-festival) 0%, #DB2777 100%);
+    border-color: transparent;
+    color: #FFFFFF;
+}
+
+.enlace-siguiente:hover {
+    background: linear-gradient(135deg, #F9A8D4 0%, var(--rosa-festival) 100%);
+    color: #210715;
+}
+
+/* ---------------- HERO TEMPORADA 5 ---------------- */
+.hero-t5 {
+    background:
+        radial-gradient(circle at 82% 22%, rgba(244, 114, 182, 0.24) 0%, transparent 46%),
+        radial-gradient(circle at 18% 76%, rgba(168, 85, 247, 0.26) 0%, transparent 50%),
+        linear-gradient(135deg, #130B22 0%, #24163D 65%, #22122B 100%);
+    padding: 3.3rem 1.5rem;
+    border-bottom: 1px solid var(--borde-amatista);
+}
+
+.hero-contenedor {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 305px 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.marco-poster-t5 {
+    background-color: var(--panel-diosa);
+    border: 2px solid var(--lila-brillante);
+    border-radius: 16px;
+    padding: 0.75rem;
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.3), var(--sombra-imperial);
+}
+
+.marco-poster-t5 img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.marco-poster-t5 figcaption {
+    margin-top: 0.65rem;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--texto-suave);
+}
+
+.etiqueta-t5 {
+    display: inline-block;
+    background-color: rgba(244, 114, 182, 0.16);
+    border: 1px solid rgba(244, 114, 182, 0.55);
+    color: #FBCFE8;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.85rem;
+}
+
+.hero-texto h1 {
+    font-size: clamp(1.85rem, 3.1vw, 2.7rem);
+    line-height: 1.2;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+}
+
+.bajadilla-t5 {
+    color: #E2D9F0;
+    font-size: 1.03rem;
+    margin-bottom: 1.5rem;
+}
+
+.chips-t5 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.72rem;
+}
+
+.chips-t5 span {
+    background-color: rgba(18, 13, 29, 0.8);
+    border: 1px solid rgba(216, 180, 254, 0.35);
+    padding: 0.45rem 0.92rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    color: var(--plata-lunar);
+}
+
+.chips-t5 strong {
+    color: #F9A8D4;
+}
+
+/* ---------------- CONTENIDO PRINCIPAL ---------------- */
+.contenedor-principal {
+    max-width: 1060px;
+    margin: 2.7rem auto;
+    padding: 0 1.5rem;
+}
+
+.tarjeta-t5 {
+    background-color: var(--purpura-folkvangr);
+    border: 1px solid var(--borde-amatista);
+    border-radius: 18px;
+    padding: 2.8rem 3.1rem;
+    box-shadow: var(--sombra-imperial);
+}
+
+.bloque-t5 {
+    margin-bottom: 2.25rem;
+}
+
+.bloque-t5 h2,
+.bloque-ficha h2,
+.bloque-multimedia h2 {
+    font-size: 1.52rem;
+    color: var(--lila-brillante);
+    margin-bottom: 1rem;
+    padding-left: 0.95rem;
+    border-left: 4px solid var(--rosa-festival);
+}
+
+.bloque-t5 p {
+    text-align: justify;
+    margin-bottom: 1.05rem;
+    color: var(--plata-lunar);
+    font-size: 1.02rem;
+}
+
+/* ---------------- FICHA TÉCNICA ---------------- */
+.bloque-ficha {
+    margin: 2.5rem 0;
+}
+
+.tabla-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--borde-amatista);
+}
+
+.tabla-t5 {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--panel-diosa);
+}
+
+.tabla-t5 th,
+.tabla-t5 td {
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(216, 180, 254, 0.14);
+}
+
+.tabla-t5 th {
+    width: 32%;
+    background-color: rgba(168, 85, 247, 0.22);
+    color: #F5D0FE;
+    font-weight: 700;
+}
+
+.tabla-t5 tr:last-child th,
+.tabla-t5 tr:last-child td {
+    border-bottom: none;
+}
+
+/* ---------------- MULTIMEDIA ---------------- */
+.bloque-multimedia {
+    margin: 2.5rem 0;
+    padding-top: 1.8rem;
+    border-top: 1px solid var(--borde-amatista);
+}
+
+.grid-media-t5 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.caja-media-t5 {
+    background-color: var(--panel-diosa);
+    border: 1px solid var(--borde-amatista);
+    border-top: 4px solid var(--rosa-festival);
+    border-radius: 14px;
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.caja-media-t5 h3 {
+    color: #F9A8D4;
+    font-size: 1.07rem;
+}
+
+.caja-media-t5 p {
+    font-size: 0.92rem;
+    color: var(--texto-suave);
+}
+
+.caja-media-t5 audio {
+    width: 100%;
+    margin-top: auto;
+}
+
+.caja-media-t5 video {
+    width: 100%;
+    border-radius: 10px;
+    background-color: #090512;
+    max-height: 280px;
+}
+
+/* ---------------- NAVEGACIÓN OBLIGATORIA INFERIOR ---------------- */
+.nav-inferior-t5 {
+    margin-top: 2.6rem;
+    padding-top: 1.8rem;
+    border-top: 2px solid var(--amatista-freya);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.btn-t5 {
+    text-decoration: none;
+    text-align: center;
+    padding: 0.85rem 1.2rem;
+    border-radius: 10px;
+    font-weight: 800;
+    transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-ant {
+    background-color: var(--panel-diosa);
+    color: var(--lila-brillante);
+    border: 2px solid var(--amatista-freya);
+}
+
+.btn-ant:hover {
+    background-color: var(--amatista-freya);
+    color: #160924;
+    transform: translateY(-2px);
+}
+
+.btn-reg {
+    background-color: rgba(251, 191, 36, 0.14);
+    color: #FDE68A;
+    border: 2px solid var(--oro-divino);
+}
+
+.btn-reg:hover {
+    background-color: var(--oro-divino);
+    color: #1F1203;
+}
+
+.btn-sig {
+    background: linear-gradient(135deg, var(--rosa-festival) 0%, #DB2777 100%);
+    color: #FFFFFF;
+    border: 2px solid transparent;
+    box-shadow: 0 8px 20px rgba(244, 114, 182, 0.32);
+}
+
+.btn-sig:hover {
+    background: linear-gradient(135deg, #F9A8D4 0%, var(--rosa-festival) 100%);
+    color: #210715;
+    transform: translateY(-2px);
+}
+
+/* ---------------- PIE DE PÁGINA ---------------- */
+.pie-t5 {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+    background-color: #090611;
+    border-top: 2px solid rgba(168, 85, 247, 0.35);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 860px) {
+    .hero-contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .marco-poster-t5 {
+        max-width: 310px;
+        margin: 0 auto;
+    }
+
+    .tarjeta-t5 {
+        padding: 1.8rem 1.4rem;
+    }
+
+    .grid-media-t5,
+    .nav-inferior-t5 {
+        grid-template-columns: 1fr;
+    }
+    p a[href*="fuentes.html"] {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    opacity: 0.88;
+}
+
+p a[href*="fuentes.html"]:hover {
+    text-decoration: underline;
+    opacity: 1;
+}
+}

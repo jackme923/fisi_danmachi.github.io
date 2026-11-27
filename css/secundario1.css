@@ -1,0 +1,386 @@
+:root {
+    --naranja-fuego: #E86A17;
+    --naranja-intenso: #FF7F2A;
+    --ambar-dorado: #F4B942;
+    --marron-oscuro: #1C1410;
+    --gris-carbon: #282422;
+    --superficie-panel: #241B16;
+    --texto-claro: #F6EFEA;
+    --texto-suave: #D6C7BC;
+    --borde-calido: rgba(244, 185, 66, 0.28);
+    --sombra-fuego: 0 16px 38px rgba(0, 0, 0, 0.52);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(180deg, var(--marron-oscuro) 0%, var(--gris-carbon) 55%, #16110E 100%);
+    color: var(--texto-claro);
+    line-height: 1.75;
+    min-height: 100vh;
+}
+
+/* ---------------- ENCABEZADO SUPERIOR ---------------- */
+.encabezado-temporada {
+    background-color: rgba(28, 20, 16, 0.96);
+    border-bottom: 3px solid var(--naranja-fuego);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+.contenedor-header {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0.9rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.ruta-miga {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.92rem;
+    color: var(--texto-suave);
+}
+
+.etiqueta-temp {
+    background-color: var(--naranja-fuego);
+    color: #FFFFFF;
+    font-weight: 800;
+    padding: 0.25rem 0.7rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.separador {
+    color: var(--ambar-dorado);
+    font-weight: 700;
+}
+
+.nav-rapida {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.btn-nav {
+    text-decoration: none;
+    color: var(--texto-claro);
+    border: 1px solid var(--borde-calido);
+    padding: 0.48rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.btn-nav:hover {
+    background-color: rgba(244, 185, 66, 0.16);
+    border-color: var(--ambar-dorado);
+}
+
+.btn-acento {
+    background-color: var(--naranja-fuego);
+    border-color: var(--naranja-fuego);
+    color: #FFFFFF;
+}
+
+.btn-acento:hover {
+    background-color: var(--naranja-intenso);
+    border-color: var(--ambar-dorado);
+}
+
+/* ---------------- HERO TEMPORADA 1 ---------------- */
+.hero-t1 {
+    background: radial-gradient(circle at 18% 30%, rgba(232, 106, 23, 0.28) 0%, rgba(28, 20, 16, 0.95) 68%);
+    border-bottom: 1px solid var(--borde-calido);
+    padding: 3.2rem 1.5rem;
+}
+
+.hero-grid {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.marco-poster {
+    background-color: var(--superficie-panel);
+    border: 2px solid var(--ambar-dorado);
+    border-radius: 14px;
+    padding: 0.75rem;
+    box-shadow: var(--sombra-fuego);
+}
+
+.marco-poster img {
+    width: 100%;
+    height: auto;
+    border-radius: 9px;
+    display: block;
+}
+
+.marco-poster figcaption {
+    margin-top: 0.65rem;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--texto-suave);
+}
+
+.sub-etiqueta {
+    display: inline-block;
+    color: var(--ambar-dorado);
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+}
+
+.hero-info h1 {
+    font-size: clamp(1.85rem, 3.2vw, 2.7rem);
+    line-height: 1.2;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.5);
+}
+
+.resumen-hero {
+    font-size: 1.04rem;
+    color: var(--texto-suave);
+    margin-bottom: 1.5rem;
+}
+
+.datos-destacados {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.chip-dato {
+    background-color: rgba(232, 106, 23, 0.18);
+    border: 1px solid rgba(244, 185, 66, 0.45);
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    color: var(--texto-claro);
+}
+
+.chip-dato strong {
+    color: var(--ambar-dorado);
+}
+
+/* ---------------- CONTENIDO PRINCIPAL ---------------- */
+.contenedor-principal {
+    max-width: 1060px;
+    margin: 2.6rem auto;
+    padding: 0 1.5rem;
+}
+
+.cuerpo-articulo {
+    background-color: var(--superficie-panel);
+    border: 1px solid var(--borde-calido);
+    border-radius: 18px;
+    padding: 2.8rem 3rem;
+    box-shadow: var(--sombra-fuego);
+}
+
+.bloque-texto {
+    margin-bottom: 2.3rem;
+}
+
+.bloque-texto h2,
+.bloque-ficha h2,
+.bloque-multimedia h2 {
+    font-size: 1.55rem;
+    color: var(--ambar-dorado);
+    margin-bottom: 1rem;
+    padding-left: 0.95rem;
+    border-left: 5px solid var(--naranja-fuego);
+}
+
+.bloque-texto p {
+    text-align: justify;
+    margin-bottom: 1.05rem;
+    color: var(--texto-claro);
+    font-size: 1.02rem;
+}
+
+/* ---------------- FICHA TÉCNICA ---------------- */
+.bloque-ficha {
+    margin: 2.5rem 0;
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--borde-calido);
+}
+
+.tabla-ficha {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--gris-carbon);
+}
+
+.tabla-ficha th,
+.tabla-ficha td {
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tabla-ficha th {
+    width: 32%;
+    background-color: rgba(232, 106, 23, 0.22);
+    color: var(--ambar-dorado);
+    font-weight: 700;
+}
+
+.tabla-ficha tr:last-child th,
+.tabla-ficha tr:last-child td {
+    border-bottom: none;
+}
+
+/* ---------------- MULTIMEDIA ---------------- */
+.bloque-multimedia {
+    margin: 2.5rem 0;
+    padding-top: 1.8rem;
+    border-top: 1px solid var(--borde-calido);
+}
+
+.grid-media {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.tarjeta-media {
+    background-color: var(--gris-carbon);
+    border: 1px solid var(--borde-calido);
+    border-radius: 14px;
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.tarjeta-media h3 {
+    color: var(--naranja-intenso);
+    font-size: 1.08rem;
+}
+
+.tarjeta-media p {
+    font-size: 0.92rem;
+    color: var(--texto-suave);
+}
+
+.tarjeta-media audio {
+    width: 100%;
+    margin-top: auto;
+}
+
+.tarjeta-media video {
+    width: 100%;
+    border-radius: 10px;
+    background-color: #0D0907;
+    max-height: 280px;
+}
+
+/* ---------------- NAVEGACIÓN OBLIGATORIA INFERIOR ---------------- */
+.navegacion-secundaria {
+    margin-top: 2.6rem;
+    padding-top: 1.8rem;
+    border-top: 2px solid var(--naranja-fuego);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.btn-control {
+    text-decoration: none;
+    padding: 0.85rem 1.7rem;
+    border-radius: 10px;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-regresar {
+    background-color: var(--gris-carbon);
+    color: var(--ambar-dorado);
+    border: 2px solid var(--ambar-dorado);
+}
+
+.btn-regresar:hover {
+    background-color: var(--ambar-dorado);
+    color: var(--marron-oscuro);
+    transform: translateY(-2px);
+}
+
+.btn-siguiente {
+    background: linear-gradient(135deg, var(--naranja-fuego) 0%, #C9520B 100%);
+    color: #FFFFFF;
+    border: 2px solid transparent;
+    box-shadow: 0 8px 20px rgba(232, 106, 23, 0.35);
+}
+
+.btn-siguiente:hover {
+    background: linear-gradient(135deg, var(--naranja-intenso) 0%, var(--naranja-fuego) 100%);
+    transform: translateY(-2px);
+}
+
+/* ---------------- PIE DE PÁGINA ---------------- */
+.pie-temporada {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+    background-color: #130D0A;
+    border-top: 2px solid var(--borde-calido);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 860px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .marco-poster {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .cuerpo-articulo {
+        padding: 1.8rem 1.4rem;
+    }
+
+    .grid-media {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 540px) {
+    .navegacion-secundaria {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+}

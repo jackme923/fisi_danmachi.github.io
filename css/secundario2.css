@@ -1,0 +1,396 @@
+:root {
+    --terracota: #B84A27;
+    --oxido-oscuro: #8E3418;
+    --crema: #F2E9E1;
+    --crema-clara: #FBF7F3;
+    --ocre: #C98A2E;
+    --petroleo: #252E32;
+    --petroleo-profundo: #1A2124;
+    --texto-oscuro: #242B2E;
+    --texto-secundario: #525E63;
+    --borde-calido: #DCCAC0;
+    --sombra-editorial: 0 14px 34px rgba(37, 46, 50, 0.16);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--crema);
+    color: var(--texto-oscuro);
+    line-height: 1.75;
+}
+
+/* ---------------- ENCABEZADO ---------------- */
+.encabezado-t2 {
+    background-color: var(--petroleo);
+    border-bottom: 4px solid var(--terracota);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.28);
+}
+
+.contenedor-header {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0.9rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.identificador-pag {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.badge-t2 {
+    background-color: var(--terracota);
+    color: var(--crema-clara);
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.28rem 0.75rem;
+    border-radius: 6px;
+}
+
+.titulo-corto {
+    color: var(--crema);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.nav-superior {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+}
+
+.enlace-nav {
+    text-decoration: none;
+    color: var(--crema);
+    border: 1px solid rgba(242, 233, 225, 0.28);
+    padding: 0.45rem 0.95rem;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.enlace-nav:hover {
+    background-color: rgba(201, 138, 46, 0.24);
+    border-color: var(--ocre);
+}
+
+.enlace-centro {
+    border-color: var(--ocre);
+    color: #F4D29A;
+}
+
+.enlace-acento {
+    background-color: var(--terracota);
+    border-color: var(--terracota);
+    color: #FFFFFF;
+}
+
+.enlace-acento:hover {
+    background-color: var(--oxido-oscuro);
+}
+
+/* ---------------- HERO TEMPORADA 2 ---------------- */
+.hero-t2 {
+    background: linear-gradient(135deg, var(--petroleo) 0%, #313C40 60%, #4C2A20 100%);
+    color: var(--crema-clara);
+    padding: 3.2rem 1.5rem;
+    border-bottom: 5px solid var(--ocre);
+}
+
+.hero-contenedor {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.poster-caja {
+    background-color: var(--crema-clara);
+    padding: 0.75rem;
+    border-radius: 14px;
+    border: 3px solid var(--ocre);
+    box-shadow: 0 18px 34px rgba(0, 0, 0, 0.42);
+}
+
+.poster-caja img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.poster-caja figcaption {
+    margin-top: 0.6rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--texto-secundario);
+    font-weight: 600;
+}
+
+.etiqueta-arco {
+    display: inline-block;
+    background-color: rgba(201, 138, 46, 0.22);
+    border: 1px solid var(--ocre);
+    color: #F7D79E;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.9rem;
+}
+
+.hero-descripcion h1 {
+    font-size: clamp(1.85rem, 3.1vw, 2.65rem);
+    line-height: 1.22;
+    margin-bottom: 1rem;
+    color: #FFFFFF;
+}
+
+.intro-hero {
+    color: #E7DDD5;
+    font-size: 1.03rem;
+    margin-bottom: 1.5rem;
+}
+
+.lista-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+}
+
+.lista-chips span {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-left: 3px solid var(--terracota);
+    padding: 0.45rem 0.9rem;
+    border-radius: 6px;
+    font-size: 0.88rem;
+}
+
+.lista-chips strong {
+    color: #F7D79E;
+}
+
+/* ---------------- CONTENIDO PRINCIPAL ---------------- */
+.contenedor-articulo {
+    max-width: 1060px;
+    margin: 2.6rem auto;
+    padding: 0 1.5rem;
+}
+
+.hoja-contenido {
+    background-color: var(--crema-clara);
+    border: 1px solid var(--borde-calido);
+    border-radius: 18px;
+    padding: 2.8rem 3.1rem;
+    box-shadow: var(--sombra-editorial);
+}
+
+.seccion-narrativa {
+    margin-bottom: 2.2rem;
+}
+
+.seccion-narrativa h2,
+.seccion-ficha h2,
+.seccion-media h2 {
+    font-size: 1.52rem;
+    color: var(--petroleo);
+    margin-bottom: 0.95rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 2px solid var(--terracota);
+    display: inline-block;
+}
+
+.seccion-narrativa p {
+    text-align: justify;
+    margin-bottom: 1rem;
+    color: var(--texto-oscuro);
+    font-size: 1.02rem;
+}
+
+/* ---------------- FICHA TÉCNICA ---------------- */
+.seccion-ficha {
+    margin: 2.4rem 0;
+}
+
+.contenedor-tabla {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--borde-calido);
+    margin-top: 0.4rem;
+}
+
+.tabla-datos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+.tabla-datos th,
+.tabla-datos td {
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid #ECE2DA;
+}
+
+.tabla-datos th {
+    width: 32%;
+    background-color: var(--petroleo);
+    color: #F7D79E;
+    font-weight: 700;
+}
+
+.tabla-datos tr:nth-child(even) td {
+    background-color: #FAF4EF;
+}
+
+/* ---------------- MULTIMEDIA ---------------- */
+.seccion-media {
+    margin: 2.5rem 0;
+    padding-top: 1.8rem;
+    border-top: 2px dashed var(--borde-calido);
+}
+
+.grid-multimedia {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+    margin-top: 0.6rem;
+}
+
+.panel-media {
+    background-color: var(--crema);
+    border: 1px solid var(--borde-calido);
+    border-top: 4px solid var(--terracota);
+    border-radius: 12px;
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.panel-media h3 {
+    color: var(--oxido-oscuro);
+    font-size: 1.06rem;
+}
+
+.panel-media p {
+    font-size: 0.92rem;
+    color: var(--texto-secundario);
+}
+
+.panel-media audio {
+    width: 100%;
+    margin-top: auto;
+}
+
+.panel-media video {
+    width: 100%;
+    border-radius: 8px;
+    background-color: var(--petroleo-profundo);
+    max-height: 280px;
+}
+
+/* ---------------- NAVEGACIÓN OBLIGATORIA INFERIOR ---------------- */
+.navegacion-pie {
+    margin-top: 2.6rem;
+    padding-top: 1.8rem;
+    border-top: 2px solid var(--petroleo);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: center;
+}
+
+.btn-ruta {
+    text-decoration: none;
+    text-align: center;
+    padding: 0.85rem 1.2rem;
+    border-radius: 10px;
+    font-weight: 800;
+    transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-anterior {
+    background-color: var(--petroleo);
+    color: var(--crema-clara);
+}
+
+.btn-anterior:hover {
+    background-color: var(--petroleo-profundo);
+    transform: translateY(-2px);
+}
+
+.btn-regresar {
+    background-color: var(--crema);
+    color: var(--petroleo);
+    border: 2px solid var(--ocre);
+}
+
+.btn-regresar:hover {
+    background-color: var(--ocre);
+    color: #FFFFFF;
+}
+
+.btn-siguiente {
+    background-color: var(--terracota);
+    color: #FFFFFF;
+}
+
+.btn-siguiente:hover {
+    background-color: var(--oxido-oscuro);
+    transform: translateY(-2px);
+}
+
+/* ---------------- PIE DE PÁGINA ---------------- */
+.pie-t2 {
+    background-color: var(--petroleo-profundo);
+    color: #D2C7BE;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+    border-top: 3px solid var(--terracota);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 860px) {
+    .hero-contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .poster-caja {
+        max-width: 310px;
+        margin: 0 auto;
+    }
+
+    .hoja-contenido {
+        padding: 1.8rem 1.4rem;
+    }
+
+    .grid-multimedia,
+    .navegacion-pie {
+        grid-template-columns: 1fr;
+    }
+}

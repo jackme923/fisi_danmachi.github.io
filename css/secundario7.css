@@ -1,0 +1,409 @@
+:root {
+    --noche-orion: #091022;
+    --indigo-astral: #111C38;
+    --panel-estelar: #18274B;
+    --cian-artemisa: #38BDF8;
+    --azul-celeste: #7DD3FC;
+    --oro-constelacion: #FACC15;
+    --plata-estelar: #EEF5FF;
+    --texto-bruma: #B8CAE6;
+    --borde-astral: rgba(56, 189, 248, 0.34);
+    --sombra-cosmica: 0 20px 46px rgba(2, 6, 18, 0.65);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(180deg, #050A17 0%, var(--noche-orion) 45%, #0F1933 100%);
+    color: var(--plata-estelar);
+    line-height: 1.76;
+    min-height: 100vh;
+}
+
+/* ---------------- ENCABEZADO ---------------- */
+.encabezado-exp {
+    background-color: rgba(8, 15, 32, 0.94);
+    border-bottom: 3px solid var(--cian-artemisa);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.contenedor-header {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0.9rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.marca-exp {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.insignia-exp {
+    background: linear-gradient(135deg, var(--cian-artemisa) 0%, #0284C7 100%);
+    color: #041526;
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.28rem 0.78rem;
+    border-radius: 6px;
+}
+
+.subtitulo-exp {
+    color: var(--texto-bruma);
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.nav-superior {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+}
+
+.enlace-nav {
+    text-decoration: none;
+    color: var(--plata-estelar);
+    border: 1px solid var(--borde-astral);
+    padding: 0.45rem 0.95rem;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.enlace-nav:hover {
+    background-color: rgba(56, 189, 248, 0.18);
+    border-color: var(--azul-celeste);
+}
+
+.enlace-regresar {
+    border-color: rgba(250, 204, 21, 0.5);
+    color: #FEF08A;
+}
+
+.enlace-fuentes {
+    background: linear-gradient(135deg, var(--oro-constelacion) 0%, #CA8A04 100%);
+    border-color: transparent;
+    color: #1C1302;
+}
+
+.enlace-fuentes:hover {
+    background: linear-gradient(135deg, #FEF08A 0%, var(--oro-constelacion) 100%);
+    color: #140D01;
+}
+
+/* ---------------- HERO UNIVERSO EXPANDIDO ---------------- */
+.hero-exp {
+    background:
+        radial-gradient(circle at 80% 20%, rgba(56, 189, 248, 0.25) 0%, transparent 48%),
+        radial-gradient(circle at 18% 82%, rgba(250, 204, 21, 0.14) 0%, transparent 44%),
+        linear-gradient(135deg, #091229 0%, #132247 65%, #0D1935 100%);
+    padding: 3.3rem 1.5rem;
+    border-bottom: 1px solid var(--borde-astral);
+}
+
+.hero-contenedor {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 470px 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.marco-poster-exp {
+    background-color: var(--panel-estelar);
+    border: 2px solid var(--cian-artemisa);
+    border-radius: 16px;
+    padding: 0.75rem;
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.28), var(--sombra-cosmica);
+     max-width: 470px;
+    width: 100%;
+    justify-self: center;
+    align-self: center;
+}
+
+.marco-poster-exp img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.marco-poster-exp figcaption {
+    margin-top: 0.65rem;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--texto-bruma);
+}
+
+.etiqueta-exp {
+    display: inline-block;
+    background-color: rgba(250, 204, 21, 0.14);
+    border: 1px solid rgba(250, 204, 21, 0.55);
+    color: #FEF08A;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.85rem;
+}
+
+.hero-texto h1 {
+    font-size: clamp(1.85rem, 3.1vw, 2.68rem);
+    line-height: 1.2;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+}
+
+.bajadilla-exp {
+    color: #D7E5FA;
+    font-size: 1.03rem;
+    margin-bottom: 1.5rem;
+}
+
+.chips-exp {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.72rem;
+}
+
+.chips-exp span {
+    background-color: rgba(9, 16, 34, 0.8);
+    border: 1px solid rgba(125, 211, 252, 0.35);
+    padding: 0.45rem 0.92rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    color: var(--plata-estelar);
+}
+
+.chips-exp strong {
+    color: var(--azul-celeste);
+}
+
+/* ---------------- CONTENIDO PRINCIPAL ---------------- */
+.contenedor-principal {
+    max-width: 1060px;
+    margin: 2.7rem auto;
+    padding: 0 1.5rem;
+}
+
+.tarjeta-exp {
+    background-color: var(--indigo-astral);
+    border: 1px solid var(--borde-astral);
+    border-radius: 18px;
+    padding: 2.8rem 3.1rem;
+    box-shadow: var(--sombra-cosmica);
+}
+
+.bloque-exp {
+    margin-bottom: 2.25rem;
+}
+
+.bloque-exp h2,
+.bloque-ficha h2,
+.bloque-multimedia h2 {
+    font-size: 1.52rem;
+    color: var(--azul-celeste);
+    margin-bottom: 1rem;
+    padding-left: 0.95rem;
+    border-left: 4px solid var(--oro-constelacion);
+}
+
+.bloque-exp p {
+    text-align: justify;
+    margin-bottom: 1.05rem;
+    color: var(--plata-estelar);
+    font-size: 1.02rem;
+}
+
+/* ---------------- FICHA TÉCNICA ---------------- */
+.bloque-ficha {
+    margin: 2.5rem 0;
+}
+
+.tabla-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--borde-astral);
+}
+
+.tabla-exp {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--panel-estelar);
+}
+
+.tabla-exp thead th {
+    background-color: rgba(56, 189, 248, 0.22);
+    color: #E0F2FE;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+}
+
+.tabla-exp th,
+.tabla-exp td {
+    padding: 0.95rem 1.1rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(125, 211, 252, 0.16);
+    vertical-align: top;
+}
+
+.tabla-exp tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ---------------- MULTIMEDIA ---------------- */
+.bloque-multimedia {
+    margin: 2.5rem 0;
+    padding-top: 1.8rem;
+    border-top: 1px solid var(--borde-astral);
+}
+
+.grid-media-exp {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.caja-media-exp {
+    background-color: var(--panel-estelar);
+    border: 1px solid var(--borde-astral);
+    border-top: 4px solid var(--oro-constelacion);
+    border-radius: 14px;
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.caja-media-exp h3 {
+    color: #FEF08A;
+    font-size: 1.07rem;
+}
+
+.caja-media-exp p {
+    font-size: 0.92rem;
+    color: var(--texto-bruma);
+}
+
+.caja-media-exp audio {
+    width: 100%;
+    margin-top: auto;
+}
+
+.caja-media-exp video {
+    width: 100%;
+    border-radius: 10px;
+    background-color: #050914;
+    max-height: 280px;
+}
+
+/* ---------------- NAVEGACIÓN OBLIGATORIA INFERIOR ---------------- */
+.nav-inferior-exp {
+    margin-top: 2.6rem;
+    padding-top: 1.8rem;
+    border-top: 2px solid var(--cian-artemisa);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.btn-exp {
+    text-decoration: none;
+    text-align: center;
+    padding: 0.85rem 1.2rem;
+    border-radius: 10px;
+    font-weight: 800;
+    transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-ant {
+    background-color: var(--panel-estelar);
+    color: var(--azul-celeste);
+    border: 2px solid var(--cian-artemisa);
+}
+
+.btn-ant:hover {
+    background-color: var(--cian-artemisa);
+    color: #041526;
+    transform: translateY(-2px);
+}
+
+.btn-reg {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: var(--plata-estelar);
+    border: 2px solid rgba(226, 232, 240, 0.45);
+}
+
+.btn-reg:hover {
+    background-color: var(--plata-estelar);
+    color: #091022;
+}
+
+.btn-sig {
+    background: linear-gradient(135deg, var(--oro-constelacion) 0%, #CA8A04 100%);
+    color: #1A1202;
+    border: 2px solid transparent;
+    box-shadow: 0 8px 20px rgba(250, 204, 21, 0.3);
+}
+
+.btn-sig:hover {
+    background: linear-gradient(135deg, #FEF08A 0%, var(--oro-constelacion) 100%);
+    transform: translateY(-2px);
+}
+
+/* ---------------- PIE DE PÁGINA ---------------- */
+.pie-exp {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    color: var(--texto-bruma);
+    font-size: 0.9rem;
+    background-color: #050914;
+    border-top: 2px solid rgba(56, 189, 248, 0.35);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 860px) {
+    .hero-contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .marco-poster-exp {
+        max-width: 310px;
+        margin: 0 auto;
+    }
+
+    .tarjeta-exp {
+        padding: 1.8rem 1.4rem;
+    }
+
+    .grid-media-exp,
+    .nav-inferior-exp {
+        grid-template-columns: 1fr;
+    }
+}
